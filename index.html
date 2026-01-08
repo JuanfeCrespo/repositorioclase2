@@ -32,6 +32,9 @@
             display: flex;
             justify-content: center;
             background-color: #333;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
         }
 
         nav a {
@@ -58,3 +61,108 @@
         }
 
         .artistas, .generos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #2e2e2e;
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background-color: #ff4f4f;
+            color: #fff;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #333;
+            margin-top: 40px;
+        }
+
+        footer p {
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Mundo Musical
+    </header>
+
+    <nav>
+        <a href="#artistas">Artistas</a>
+        <a href="#generos">Géneros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="artistas">
+        <h2>Artistas Destacados</h2>
+        <div class="artistas">
+            <div class="card">
+                <img src="https://via.placeholder.com/200x200.png?text=Freddie+Mercury" alt="Freddie Mercury">
+                <h3>Freddie Mercury</h3>
+                <p>Líder de Queen, maestro del rock y el espectáculo.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/200x200.png?text=Adele" alt="Adele">
+                <h3>Adele</h3>
+                <p>Voz potente y emotiva, reina del soul y pop contemporáneo.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/200x200.png?text=Slash" alt="Slash">
+                <h3>Slash</h3>
+                <p>Guitarrista icónico de Guns N’ Roses, rey del rock clásico.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="generos">
+        <h2>Géneros Musicales</h2>
+        <div class="generos">
+            <div class="card">
+                <h3>Rock</h3>
+                <p>Guitarras poderosas, batería intensa y voces únicas.</p>
+            </div>
+            <div class="card">
+                <h3>Pop</h3>
+                <p>Melodías pegajosas y ritmos que conquistan el mundo.</p>
+            </div>
+            <div class="card">
+                <h3>Jazz</h3>
+                <p>Improvisación y armonías sofisticadas llenas de estilo.</p>
+            </div>
+            <div class="card">
+                <h3>Hip Hop</h3>
+                <p>Ritmo, rimas y cultura urbana que impacta generaciones.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p style="text-align:center;">Para más información sobre música, síguenos en nuestras redes sociales o envíanos un correo a <strong>info@mundomusical.com</strong>.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Mundo Musical. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
